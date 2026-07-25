@@ -221,7 +221,27 @@ nReturned: 16141
 
 ### Докази для звіту / скріншоти
 
-Два блоки вище — зафіксований вивід термінала з реального запуску та доказ виконання вимоги. Для візуального звіту можна також зробити два скріншоти термінала: один із `Task 1: before index`/`after index`, інший із `Task 2: before work-music index`/`after work-music index`. На кожному мають бути видні `winningPlan`, `indexName`, `totalKeysExamined`, `totalDocsExamined` і `nReturned`.
+Два блоки вище — зафіксований вивід термінала з реального запуску. Нижче наведені його скріншоти; на них видно `winningPlan`, `indexName`, `totalKeysExamined`, `totalDocsExamined` і `nReturned`.
+
+#### Завдання 4.1 — genre + danceability + popularity
+
+До створення індексу:
+
+![Task 1 — explain до індексу](img/task1_before.png)
+
+Після створення індексу `genre_danceability_popularity`:
+
+![Task 1 — explain після індексу](img/task1_after.png)
+
+#### Завдання 4.2 — work-music filters
+
+До створення індексу:
+
+![Task 2 — explain до індексу](img/task2_before.png)
+
+Після створення індексу `work_music_filters`:
+
+![Task 2 — explain після індексу](img/task2_after.png)
 
 ### Завдання 4.3: чи є запит покривним?
 
