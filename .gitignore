@@ -1,0 +1,18 @@
+# Secrets and local data
+.env
+atlas-credentials.env
+dataset.csv
+.kagglehub/
+.tools/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
